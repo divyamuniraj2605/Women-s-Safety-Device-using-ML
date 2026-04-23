@@ -1,0 +1,49 @@
+# IoT Women's Safety Device - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Speech Recognition
+SpeechRecognition==3.10.0
+PyAudio==0.2.13
+
+# Computer Vision
+opencv-python==4.8.1.78
+
+# HTTP Requests & Web APIs
+requests==2.31.0
+
+# Location Services
+geocoder==1.38.1
+
+# Optional: For future LLM integration
+# Uncomment these when ready to use local LLaVA model
+# llama-cpp-python==0.2.11
+# Pillow==10.1.0
+
+# Optional: For better GPIO support (Raspberry Pi only)
+# RPi.GPIO==0.7.1
+# smbus2==0.4.3
+
+# Optional: For hardware sensor libraries
+# max30102==1.0.0
+# mpu6050-raspberrypi==1.2.0
+# adafruit-circuitpython-adxl34x==1.12.12
+
+# Optional: For GSM module (serial communication)
+# pyserial==3.5
+
+# Optional: For GPS parsing
+# pynmea2==1.18.0
+
+# Optional: For Twilio SMS (alternative to GSM module)
+# twilio==8.10.0
+
+# Optional: For advanced image processing
+# numpy==1.24.3
+# scikit-image==0.21.0
+
+# Optional: For TensorFlow Lite (custom ML models)
+# tflite-runtime==2.13.0
+
+# Development tools
+# pytest==7.4.3
+# black==23.11.0
